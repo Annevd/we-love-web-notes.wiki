@@ -6,3 +6,7 @@
 ![IMG-8649](https://github.com/Annevd/we-love-web-notes/assets/144004647/f99cb0b7-dac6-4e30-bac7-c97f4283b990)
 ![IMG-8650](https://github.com/Annevd/we-love-web-notes/assets/144004647/78e12d5e-4893-42e1-b465-423d60f6278d)
 ![IMG-8651](https://github.com/Annevd/we-love-web-notes/assets/144004647/a2332210-8fc4-4bbd-834c-63d5ff3fa614)
+
+## Aantekeningen We <3 Web van Tim Borst (6-10-2023)
+
+![IMG-8653](https://github.com/Annevd/we-love-web-notes/assets/144004647/3a873392-c6a9-4dbc-be99-5a11a2358c75)
