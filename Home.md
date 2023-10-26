@@ -10,3 +10,8 @@
 ## Aantekeningen We <3 Web van Tim Borst (6-10-2023)
 
 ![IMG-8653](https://github.com/Annevd/we-love-web-notes/assets/144004647/3a873392-c6a9-4dbc-be99-5a11a2358c75)
+
+## Aantekeningen We <3 Web van Ischa Gast (20-10-2023)
+
+![IMG-8681](https://github.com/Annevd/we-love-web-notes/assets/144004647/9194721a-ef69-4c7f-bab1-cba2b0f6c28b)
+
