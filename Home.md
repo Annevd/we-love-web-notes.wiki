@@ -15,3 +15,12 @@
 
 ![IMG-8681](https://github.com/Annevd/we-love-web-notes/assets/144004647/9194721a-ef69-4c7f-bab1-cba2b0f6c28b)
 
+## Aantekeningen We <3 Web van Yolijn van der kolk (24-11-2023)
+
+![IMG_8757](https://github.com/Annevd/we-love-web-notes/assets/144004647/31e759b3-add3-42a8-90b4-e4d929999918)
+![IMG_8758](https://github.com/Annevd/we-love-web-notes/assets/144004647/efdbc917-fbf0-48b2-b628-4ad1888a897f)
+![IMG_8759](https://github.com/Annevd/we-love-web-notes/assets/144004647/6bbc94e3-bba2-497c-95ce-b67438fb917a)
+
+
+
+
