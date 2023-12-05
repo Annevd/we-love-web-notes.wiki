@@ -1,6 +1,6 @@
 # We Love Web Notes
 
-## Aantekeningen minisymposium Toegankelijkheid (19-9-2023)
+## Aantekeningen minisynopsium Toegankelijkheid (19-9-2023)
 
 ![IMG-8648](https://github.com/Annevd/we-love-web-notes/assets/144004647/d57ba0c6-96fc-4244-b3da-78973881c44b)
 ![IMG-8649](https://github.com/Annevd/we-love-web-notes/assets/144004647/f99cb0b7-dac6-4e30-bac7-c97f4283b990)
