@@ -21,6 +21,9 @@
 ![IMG_8758](https://github.com/Annevd/we-love-web-notes/assets/144004647/efdbc917-fbf0-48b2-b628-4ad1888a897f)
 ![IMG_8759](https://github.com/Annevd/we-love-web-notes/assets/144004647/6bbc94e3-bba2-497c-95ce-b67438fb917a)
 
+## Aantekeningen We <3 Web van Julia Miocene  (24-11-2023)
+
+![IMG_8811](https://github.com/Annevd/we-love-web-notes/assets/144004647/35d693bd-9fb4-4ede-a647-010a025b6e10)
 
 # CSS Challenges
 
