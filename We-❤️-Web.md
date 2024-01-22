@@ -23,3 +23,9 @@
 ## Aantekeningen We <3 Web van Julia Miocene  (24-11-2023)
 
 ![IMG_8811](https://github.com/Annevd/we-love-web-notes/assets/144004647/35d693bd-9fb4-4ede-a647-010a025b6e10)
+
+## Aantekeningen We <3 Web van Fenna de Wilde (19-1-2024)
+
+![IMG_9006](https://github.com/Annevd/we-love-web-notes/assets/144004647/50e4660a-f85c-480a-af3a-5b685828d6b1)
+![IMG_9007](https://github.com/Annevd/we-love-web-notes/assets/144004647/d77c7425-7ba7-432f-8f38-aa4621afef30)
+
