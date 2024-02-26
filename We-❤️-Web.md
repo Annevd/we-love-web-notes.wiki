@@ -29,3 +29,4 @@
 ![IMG_9006](https://github.com/Annevd/we-love-web-notes/assets/144004647/50e4660a-f85c-480a-af3a-5b685828d6b1)
 ![IMG_9007](https://github.com/Annevd/we-love-web-notes/assets/144004647/d77c7425-7ba7-432f-8f38-aa4621afef30)
 
+## Aantekeningen We <3 Web van Simon Riisnæs Dagfinrud (16-2-2024)
