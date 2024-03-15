@@ -35,3 +35,6 @@
 ![IMG_9143](https://github.com/Annevd/we-love-web-notes/assets/144004647/e5c6ce0d-2d92-4a79-996b-7c12f62dd1e8)
 
 ## Aantekeningen We <3 Web van Justus Sturkenboom (15-3-2024)
+
+<img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/308d3c57-f909-40e8-bbdd-ab9868164d00">
+<img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/bb4c66e1-8c67-4a98-a3e8-e19f964978c8">
