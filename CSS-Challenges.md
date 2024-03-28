@@ -29,3 +29,10 @@
 ## Aantekeningen CSS Animations
 
 ![IMG_9001](https://github.com/Annevd/we-love-web-notes/assets/144004647/6eb4cbcc-05bb-43da-baba-51535edc92e4)
+
+## Aantekeningen CSS Color Spaces
+
+![IMG_9400](https://github.com/Annevd/we-love-web-notes/assets/144004647/28233864-c33d-4a7c-8c73-d78ed61127ad)
+![IMG_9401](https://github.com/Annevd/we-love-web-notes/assets/144004647/fb648d3b-5058-452c-af44-725f9bd45ac4)
+![IMG_9402](https://github.com/Annevd/we-love-web-notes/assets/144004647/9896b13a-5ea2-4cc7-84f1-dff27485e305)
+![IMG_9403](https://github.com/Annevd/we-love-web-notes/assets/144004647/2ba857b0-f3f5-403c-9226-436ab9726a35)
