@@ -36,3 +36,10 @@
 ![IMG_9401](https://github.com/Annevd/we-love-web-notes/assets/144004647/fb648d3b-5058-452c-af44-725f9bd45ac4)
 ![IMG_9402](https://github.com/Annevd/we-love-web-notes/assets/144004647/9896b13a-5ea2-4cc7-84f1-dff27485e305)
 ![IMG_9403](https://github.com/Annevd/we-love-web-notes/assets/144004647/2ba857b0-f3f5-403c-9226-436ab9726a35)
+
+## Aantekeningen GSAP Intro 1
+
+![IMG_9446](https://github.com/Annevd/we-love-web-notes/assets/144004647/8b6288fa-5712-4072-82e8-4dc63309ff13)
+
+
+
