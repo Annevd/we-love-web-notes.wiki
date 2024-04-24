@@ -1,3 +1,17 @@
+## Websites met internationale ontwikkelingen op het gebied van frontend
+
+### Scroll-driven-animations
+
+https://scroll-driven-animations.style/
+
+### Awwwards
+
+https://www.awwwards.com/
+
+### Medium Front-end Weekly
+
+https://medium.com/front-end-weekly
+
 ## Instagram accounts met internationale ontwikkelingen op het gebied van frontend
 
 <img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/7e9f674b-582b-4099-a6a7-b3ae445bd907">
