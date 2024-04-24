@@ -10,6 +10,8 @@ https://scroll-driven-animations.style/
 
 https://www.awwwards.com/
 
+![image](https://github.com/Annevd/we-love-web-notes/assets/144004647/6cbe9462-ee80-4715-b7af-5da1e6210642)
+
 ### Medium Front-end Weekly
 
 https://medium.com/front-end-weekly
