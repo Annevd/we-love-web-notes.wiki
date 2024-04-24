@@ -1,3 +1,11 @@
 ## Instagram accounts met internationale ontwikkelingen op het gebied van frontend
 
+<img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/7e9f674b-582b-4099-a6a7-b3ae445bd907">
+
 ## Mailinglijsten met internationale ontwikkelingen op het gebied van frontend
+
+### CSS Weekly
+![image](https://github.com/Annevd/we-love-web-notes/assets/144004647/8781fc83-dc9a-4dc0-bd08-68887e6e5b9f)
+
+### Codepen Spark
+![image](https://github.com/Annevd/we-love-web-notes/assets/144004647/75bcd027-2508-4239-b250-a5641a213011)
