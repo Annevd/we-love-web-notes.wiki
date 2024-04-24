@@ -1,5 +1,9 @@
 ## Websites met internationale ontwikkelingen op het gebied van frontend
 
+Om op de hoogte te blijven van ontwikkelingen op het gebied van frontend bezoek ik regelmatig websites met daarin informatie over de nieuwe ontwikkelingen, award winnende sites en coole tutorials.
+
+**Bijvoorbeeld:**
+
 ### Scroll-driven-animations
 
 https://scroll-driven-animations.style/
@@ -20,9 +24,13 @@ https://medium.com/front-end-weekly
 
 ## Instagram accounts met internationale ontwikkelingen op het gebied van frontend
 
+Ook volg ik een paar frontend accounts op Instagram om regelmatig interessante dingen voorbij te zien komen.
+
 <img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/7e9f674b-582b-4099-a6a7-b3ae445bd907">
 
 ## Mailinglijsten met internationale ontwikkelingen op het gebied van frontend
+
+Tot slot sta ik op 2 mailinglijsten voor coole CSS dingen en overige informatie.
 
 ### CSS Weekly
 ![image](https://github.com/Annevd/we-love-web-notes/assets/144004647/8781fc83-dc9a-4dc0-bd08-68887e6e5b9f)
