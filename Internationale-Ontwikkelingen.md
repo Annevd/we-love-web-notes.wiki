@@ -4,6 +4,8 @@
 
 https://scroll-driven-animations.style/
 
+![image](https://github.com/Annevd/we-love-web-notes/assets/144004647/a8dec75d-08e3-4d9d-b0aa-8fe9b5de72f1)
+
 ### Awwwards
 
 https://www.awwwards.com/
