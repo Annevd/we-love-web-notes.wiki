@@ -40,3 +40,6 @@
 <img width= 400 src="https://github.com/Annevd/we-love-web-notes/assets/144004647/bb4c66e1-8c67-4a98-a3e8-e19f964978c8">
 
 ## Aantekeningen We <3 Web van Gwen Bogaert (26-4-2024)
+
+![IMG_9448](https://github.com/Annevd/we-love-web-notes/assets/144004647/1ad21e62-a6c5-427f-8b7f-ec15bb8d72c6)
+![IMG_9449](https://github.com/Annevd/we-love-web-notes/assets/144004647/a12bdb46-6b7a-4913-8654-372a42d12287)
