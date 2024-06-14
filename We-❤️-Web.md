@@ -49,3 +49,5 @@
 ![IMG_9623](https://github.com/Annevd/we-love-web-notes/assets/144004647/ef609900-a2cd-41b3-9557-18971dd2cf94)
 ![IMG_9625](https://github.com/Annevd/we-love-web-notes/assets/144004647/4bb20562-70a4-41f2-b877-58fa55383d65)
 ![IMG_9626](https://github.com/Annevd/we-love-web-notes/assets/144004647/1b674928-6d58-4f72-b2f6-376a4be566ae)
+
+## Aantekeningen We <3 Web van Jad Joubran (14-6-2024)
